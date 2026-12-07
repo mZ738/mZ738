@@ -48,11 +48,12 @@ segmented VLAN network, and Home Assistant tying the house together.
 
 Enterprise tooling, scaled down to a house:
 
-- **Wazuh** as a SIEM, with agents reporting from every host
+- **Wazuh** as a SIEM with agents on every server, and **Greenbone** scanning from the inside what no agent can run on
 - **NetBox** as IPAM and inventory, feeding Prometheus service discovery automatically
-- **Self-hosted GitLab with CI on every push** — documentation, playbooks and infrastructure code live in one repository; pipelines lint, validate and secret-scan before anything merges, and the DNS cluster is managed with OpenTofu
+- **Self-hosted GitLab with CI on every push** — documentation, playbooks and infrastructure code live in one repository; pipelines lint, validate and secret-scan before anything merges, and the DNS cluster and CDN zones are managed with OpenTofu
 - **One camera pipeline for everything** — go2rtc pulls each camera once; a virtual Onvif camera I wrote feeds UniFi Protect, Frigate detects on a GPU passed through into a container, Home Assistant turns detections into Protect events
-- **Built to lose a node** — cluster HA failover with affinity rules over a dedicated migration network, encrypted redundant DNS (DoT/DoH/DoQ with failover VIPs), and a self-hosted secret store so no credentials sit in config files
+- **Local AI** — a language model on a passed-through GPU describes camera snapshots for Home Assistant and backs a self-hosted coding agent, without a cloud API
+- **Built to lose a node** — cluster HA failover with affinity rules over a dedicated migration network, encrypted redundant DNS (DoT/DoH/DoQ with failover VIPs), automated backups kept in two places, and a self-hosted secret store so no credentials sit in config files
 
 Most of what I publish here started as something I needed there first.
 
