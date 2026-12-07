@@ -24,9 +24,9 @@ and I sponsor projects I rely on.
 
 | | |
 |---|---|
-| **[rtsp2unifi-protect](https://github.com/mZ738/rtsp2unifi-protect)** · author, released (container image) | Turns any RTSP stream into a virtual Onvif camera for UniFi Protect — audio, motion events from MQTT, Prometheus metrics, offline start, and splitting multi-channel recorders into single cameras. Written for two baby monitors Protect would not take |
-| **[Proxmox VE integration for Home Assistant](https://github.com/dougiteixeira/proxmoxve)** · maintainer | New features are developed and tested in my fork [proxmoxve-integration](https://github.com/mZ738/proxmoxve-integration) before they go upstream — that repo is the beta channel if you want to try them early |
+| **[Proxmox VE integration for Home Assistant](https://github.com/dougiteixeira/proxmoxve)** · maintainer · 1k+ stars | New features are developed and tested in my fork [proxmoxve-integration](https://github.com/mZ738/proxmoxve-integration) before they go upstream — that repo is the beta channel if you want to try them early |
 | **[aioproxmox](https://github.com/CoMPaTech/aioproxmox)** · contributor | Async Python client for the Proxmox VE API, the library underneath the integration. Changes are worked out in my fork [aioproxmox](https://github.com/mZ738/aioproxmox) and go upstream |
+| **[rtsp2unifi-protect](https://github.com/mZ738/rtsp2unifi-protect)** · author, released (container image) | Turns any RTSP stream into a virtual Onvif camera for UniFi Protect — audio, motion events from MQTT, Prometheus metrics, offline start, and splitting multi-channel recorders into single cameras. Written for two baby monitors Protect would not take |
 
 ## Skills
 
@@ -57,4 +57,4 @@ Enterprise tooling, scaled down to a house:
 
 Most of what I publish here started as something I needed there first.
 
-Reach me on [LinkedIn](https://de.linkedin.com/in/marvinzetzsche).
+Questions or ideas about the Proxmox VE integration go best into its [issue tracker](https://github.com/dougiteixeira/proxmoxve/issues); for anything else, reach me on [LinkedIn](https://de.linkedin.com/in/marvinzetzsche).
